@@ -9,13 +9,14 @@ Usage:
 
 import base64
 import json
+import os
 import requests
 from datetime import datetime, timedelta
 
 BASE_URL = "https://gfleet-api.mdi.id"
-USERNAME = "rstgroup"
-PASSWORD = "~bJxx6sNwoWRAhh2LUIU7a5JpJOMnHyX"
-API_KEY = "fa7b721a-f040-4d21-9567-18c36d1204bb"
+USERNAME = os.environ["GFLEET_USERNAME"]
+PASSWORD = os.environ["GFLEET_PASSWORD"]
+API_KEY = os.environ["GFLEET_API_KEY"]
 
 # Sample NOPOL to use in parameterized requests
 SAMPLE_NOPOL = "B 9006 TEK"
